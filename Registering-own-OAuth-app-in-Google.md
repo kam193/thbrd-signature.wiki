@@ -1,0 +1,25 @@
+# Registering own OAuth app in Google
+For use in _Signature sync for Gmail_ extension for Thunderbird
+
+## Why I need this?
+
+Current extension version is still a test version for a bit of advanced users. Registering OAuth app in Google is needed to be able
+to authorize user and call Gmail API. The process is easy when you make it just for your own or limited number of users, but much complicated for a publicly available application for everyone. I'm working on it, but it takes time.
+
+In addition, using your OAuth client ID you have the full control. The extension is not storing or using it outside your computer.
+
+## How to register OAuth app
+
+Goal: You need to get a Client ID for OAuth 2.0 web application with access to Gmail API. At the day of creating this article, this is free of any costs.
+
+Registering and app is detailed described in [official Google docs](https://support.google.com/cloud/answer/6158849?hl=en#zippy=). In any doubts, refer to the official documentation. This is just an additional, not authorized help. I give no warranty it's true or up to date.
+
+Common steps list:
+1. In [Google Cloud Platform Console](https://console.cloud.google.com/) create an account and a new project and open it.
+2. Now you need to enable Gmail API. From left menu, open _API & services_, then the _Library_ and search for `Gmail API`. Enable it.
+2. Next step is creating credentials. In _API & services_ open _Credentials_. Create a new one for _OAuth client ID_ of type _web application_. 
+3. In _Authorized redirect URI_ add `https://d0f4b3164fda6c2e2fb4efacfe37c2f1da48e8f1.extensions.allizom.org` This is a unique address generated especially for the extension. If you want more explanation, see [Mozilla doc](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/identity#getting_the_redirect_url)
+4. Create it and save Client ID you get - this is what you need to put in the extension configuration. The secret key is not necessary.
+6. Last thing is to configure _Consent Screen_ with scopes. Create it, on first page fill required fields with what you want.
+7. On the second step, click `Add or delete scope`, then fill `https://www.googleapis.com/auth/gmail.settings.basic` in the text area. This scope is required to access your signature in Gmail.
+8. The app is just for you, so you don't need a verification or filling not required fields. If you are asked about the test users list, you can put all emails you will use in the extension, or enable it for everyone (with applicable restrictions for a test app).
