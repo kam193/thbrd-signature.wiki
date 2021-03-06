@@ -12,7 +12,7 @@ In addition, using your OAuth client ID you have the full control. The extension
 
 Goal: You need to get a Client ID for OAuth 2.0 web application with access to Gmail API. At the day of creating this article, this is free of any costs.
 
-Registering and app is detailed described in [official Google docs](https://support.google.com/cloud/answer/6158849?hl=en#zippy=). In any doubts, refer to the official documentation. This is just an additional, not authorized help. I give no warranty it's true or up to date.
+Registering an app is detailed described in the [official Google documentation](https://support.google.com/cloud/answer/6158849?hl=en#zippy=). In any doubts, refer to the official documentation. This is just an additional, not authorized help. I give no warranty it's true or up to date.
 
 Common steps list:
 1. In [Google Cloud Platform Console](https://console.cloud.google.com/) create an account and a new project and open it.
