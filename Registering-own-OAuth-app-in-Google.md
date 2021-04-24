@@ -18,7 +18,7 @@ Common steps list:
 1. In [Google Cloud Platform Console](https://console.cloud.google.com/) create an account and a new project and open it.
 2. Now you need to enable Gmail API. From left menu, open _API & services_, then the _Library_ and search for `Gmail API`. Enable it.
 2. Next step is creating credentials. In _API & services_ open _Credentials_. Create a new one for _OAuth client ID_ of type _web application_. 
-3. In _Authorized redirect URI_ add `https://d0f4b3164fda6c2e2fb4efacfe37c2f1da48e8f1.extensions.allizom.org` This is a unique address generated especially for the extension. If you want more explanation, see [Mozilla doc](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/identity#getting_the_redirect_url)
+3. In _Authorized redirect URI_ add `https://d0f4b3164fda6c2e2fb4efacfe37c2f1da48e8f1.extensions.allizom.org/` This is a unique address generated especially for the extension. If you want more explanation, see [Mozilla doc](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/identity#getting_the_redirect_url). Note: The `/` at the end is required.
 4. Create it and save Client ID you get - this is what you need to put in the extension configuration. The secret key is not necessary.
 6. Last thing is to configure _Consent Screen_ with scopes. Create it, on first page fill required fields with what you want.
 7. On the second step, click `Add or delete scope`, then fill `https://www.googleapis.com/auth/gmail.settings.basic` in the text area. This scope is required to access your signature in Gmail.
