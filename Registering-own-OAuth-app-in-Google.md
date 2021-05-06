@@ -8,6 +8,8 @@ to authorize user and call Gmail API. The process is easy when you make it just 
 
 In addition, using your OAuth client ID you have the full control. The extension is not storing or using it outside your computer.
 
+> Starting version 2, the extension publicated in the Thunderbird Add-on portal will contain default OAuth credentials.
+
 ## How to register OAuth app
 
 Goal: You need to get a Client ID for OAuth 2.0 web application with access to Gmail API. At the day of creating this article, this is free of any costs.
