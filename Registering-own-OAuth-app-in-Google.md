@@ -3,7 +3,7 @@ For use in _Signature sync for Gmail_ extension for Thunderbird
 
 ## When I need this?
 
-Starting version 2, the extension from the Thunderbird Add-on portal works without this. 
+Starting version 2, the extension from the Thunderbird Add-on portal **works without this**. 
 
 You need your OAuth app just when:
 
